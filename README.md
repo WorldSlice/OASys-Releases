@@ -9,6 +9,12 @@ Your machine, your keys.
 
 [Download](https://github.com/WorldSlice/OASys-Releases/releases/latest) &nbsp;|&nbsp; [Web app](https://oasys.run)
 
+[![OASys in motion](.github/media/hero.gif)](https://oasys.run)
+
+[![Watch the demo](.github/media/demo-poster.jpg)](.github/media/demo.mp4)
+
+<sub>▶ Click the poster to play the demo, or watch it live at [oasys.run](https://oasys.run).</sub>
+
 </div>
 
 ---
@@ -27,6 +33,31 @@ them **on your machine**:
   where it runs, and nothing is shared until you lend it.
 - **Same account, same devices.** Sign in with your OASys account; what you build in the browser is
   here too.
+
+## A look inside
+
+One support-triage Device, four views of the same source. The model labels the ticket; the program
+routes it.
+
+**Interactive** — the Device's own screen. Widgets observe execution and hold no data.
+
+![Interactive view](.github/media/interactive.png)
+
+**Visual** — pages, lines and cells on the grid, each cell showing its last value.
+
+![Visual view](.github/media/visual.png)
+
+**Textual** — the `.os` source that both other views compile from.
+
+![Textual view](.github/media/textual.png)
+
+**Run log** — every run, a per-cell timeline, and the typed input/output of the AI cell.
+
+![Run log](.github/media/run.png)
+
+**Evals** — pass rate per metric across benchmarked Devices.
+
+![Evals](.github/media/evals.png)
 
 ## Install
 
